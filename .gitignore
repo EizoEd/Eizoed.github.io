@@ -1,4 +1,5 @@
 _site
+.tmp_build
 .sass-cache
 Gemfile.lock
 *.gem
